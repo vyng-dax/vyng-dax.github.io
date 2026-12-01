@@ -9,9 +9,10 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Home">VY NGUYEN</a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main navigation">
       <a href="index.html#about">About</a>
       <a href="index.html#projects">Projects</a>
@@ -21,7 +22,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section class="section page-hero" id="intro">
       <p class="eyebrow"><span class="eyebrow-dot"></span> EVENT PORTFOLIO</p>
       <h1>Event Planner – In-house, <span>Classic Fine Foods</span></h1>
@@ -374,7 +375,7 @@
 
     <section class="section contact-section" id="contact">
       <div class="contact-panel">
-        <p class="eyebrow">SAY HELLO</p>
+        <p class="eyebrow">Say hello</p>
         <h2>Have a question or an opportunity?</h2>
         <p>I'm always happy to connect, whether it's a new opportunity, a project, or a question about the work in this portfolio.</p>
         <a class="button button-light" href="mailto:vynguyen.ivyng@gmail.com">Email me ↗</a>
@@ -382,19 +383,11 @@
     </section>
   </main>
 
-  <footer class="site-footer"><a class="brand" href="index.html">VY NGUYEN</a><span>Made with curiosity and a little bit of data. © <span id="year"></span></span><a href="#intro">Back to top ↑</a></footer>
-  <script>
-    const menuButton = document.querySelector('.menu-toggle');
-    const nav = document.querySelector('.nav');
-    menuButton.addEventListener('click', () => {
-      const open = nav.classList.toggle('nav-open');
-      menuButton.setAttribute('aria-expanded', String(open));
-    });
-    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      nav.classList.remove('nav-open');
-      menuButton.setAttribute('aria-expanded', 'false');
-    }));
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <footer class="site-footer">
+    <a class="brand" href="index.html">VY NGUYEN</a>
+    <span>Made with curiosity and a little bit of data. © <span id="year">2026</span></span>
+    <a href="#intro">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
