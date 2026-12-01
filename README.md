@@ -2,7 +2,7 @@
 
 A responsive portfolio site built with plain HTML and CSS. No framework or build step is required.
 
-The homepage (`index.html`) is the general portfolio hub. Event planning work lives on `events.html`. Social Media Office lives on `social-media-office.html`.
+The homepage (`index.html`) is the general portfolio hub. Event planning work lives on `events.html`. The AI Workflow page (`social-media-office.html`) covers how I work with AI day to day, including the Social Media Office demo app.
 
 ## Preview locally
 1. Open `index.html` in a browser, or serve the folder with a local static server.
