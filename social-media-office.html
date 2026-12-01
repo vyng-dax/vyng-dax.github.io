@@ -3,94 +3,140 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Social Media Office, a mini pixel-art office web app by Vy Nguyen for managing four social media bots.">
-  <title>VY NGUYEN | Social Media Office</title>
-  <link rel="icon" href="data:,">
+  <meta name="description" content="How Vy Nguyen uses AI in daily work: a team of Grok Bot agents she designed, each with one job, and rules she set, including her approval before anything is sent, posted, pushed, or paid.">
+  <title>VY NGUYEN | AI in My Daily Work</title>
+  <link rel="canonical" href="https://vyng-dax.github.io/social-media-office.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vyng-dax.github.io/social-media-office.html">
+  <meta property="og:title" content="VY NGUYEN | AI in My Daily Work">
+  <meta property="og:description" content="How Vy Nguyen uses AI in daily work: a team of Grok Bot agents she designed, each with one job, and rules she set, including her approval before anything is sent, posted, pushed, or paid.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="VY NGUYEN | AI in My Daily Work">
+  <meta name="twitter:description" content="How Vy Nguyen uses AI in daily work: a team of Grok Bot agents she designed, each with one job, and rules she set, including her approval before anything is sent, posted, pushed, or paid.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="smo">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Home">VY NGUYEN</a>
+    <a class="brand" href="index.html" aria-label="VY NGUYEN, home">VY NGUYEN</a>
     <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main navigation">
       <a href="index.html#about">About</a>
       <a href="index.html#projects">Projects</a>
       <a href="events.html">Event Planning</a>
-      <a href="social-media-office.html" aria-current="page">Social Media Office</a>
+      <a href="social-media-office.html" aria-current="page">AI Workflow</a>
       <a class="nav-contact" href="#contact">Contact ↗</a>
     </nav>
   </header>
 
   <main id="main">
     <section class="section page-hero" id="intro">
-      <p class="eyebrow"><span class="eyebrow-dot"></span> Web app</p>
-      <h1>Social Media <span>Office.</span></h1>
-      <p class="hero-description">Social Media Office (Văn phòng Social Media) is a mini pixel-art office web app where I manage four social media bots: fendi (research), dior (content &amp; strategy), prada (photo), and gucci (Threads). I assign tasks, approve posts, and review weekly metrics.</p>
-      <div class="hero-note">All data in the app is fake sample data.</div>
+      <p class="eyebrow"><span class="eyebrow-dot"></span> Daily practice</p>
+      <h1>AI in my <span>daily work.</span></h1>
+      <p class="hero-description">I use AI every day. I designed a team of Grok Bot agents myself, each with one job, and I set the rules they follow. I stay in charge: nothing is sent, posted, pushed, or paid without my approval.</p>
     </section>
 
-    <section class="smo-band" id="overview">
+    <section class="smo-band" id="principles">
       <article class="section event-case">
         <div class="section-heading">
-          <p class="eyebrow">Overview</p>
-          <h2>Four bots, one <span>pixel office.</span></h2>
+          <p class="eyebrow">How I work with AI</p>
+          <h2>Rules I set. <span>I stay in the loop.</span></h2>
         </div>
-
-        <figure class="event-hero-shot smo-shot">
-          <img src="assets/social-media-office/office.svg" alt="The Social Media Office web app, showing a pixel-art office with four bot desks and a review desk, plus tabs for the office, pending review, and weekly metrics">
-          <figcaption>The office view: desks for fendi, dior, prada, and gucci, plus a review desk. Tabs along the top open the office, pending review, and weekly metrics. A sample-data badge is visible in the header.</figcaption>
-        </figure>
-
-        <div class="smo-bots" aria-label="The four social media bots">
+        <div class="ai-principles">
           <article>
-            <span class="glance-num">Bot</span>
-            <strong>fendi</strong>
-            <p>Research</p>
+            <strong>My approval comes first</strong>
+            <p>Nothing is sent, posted, pushed, or paid until I approve it.</p>
           </article>
           <article>
-            <span class="glance-num">Bot</span>
-            <strong>dior</strong>
-            <p>Content &amp; strategy</p>
+            <strong>Facts before figures</strong>
+            <p>A confirmed-facts file is checked before any number is published.</p>
           </article>
           <article>
-            <span class="glance-num">Bot</span>
-            <strong>prada</strong>
-            <p>Photo</p>
+            <strong>My words, their names protected</strong>
+            <p>When work moves from one bot to another, a handoff checklist quotes my exact words. Client names are anonymized by default.</p>
           </article>
           <article>
-            <span class="glance-num">Bot</span>
-            <strong>gucci</strong>
-            <p>Threads</p>
+            <strong>Final versions, saved in place</strong>
+            <p>Every bot keeps a Google Drive save log, updated in place, with final versions only.</p>
           </article>
-        </div>
-
-        <dl class="event-facts">
-          <div><dt>What I do in the app</dt><dd>Assign tasks, approve posts, and review weekly metrics</dd></div>
-          <div><dt>Stack</dt><dd>FastAPI, SQLite, and vanilla HTML, CSS, and JavaScript</dd></div>
-          <div><dt>Pixel office</dt><dd>Drawn with Canvas 2D</dd></div>
-          <div><dt>Tests</dt><dd>44 pytest tests pass</dd></div>
-          <div><dt>Data</dt><dd>All data in the app is fake sample data</dd></div>
-        </dl>
-
-        <!-- Repository (private for now; add the public link here when ready):
-        <a class="project-link" href="https://github.com/vyng-dax/van-phong-social-media">View GitHub repository ↗</a>
-        -->
-
-        <div class="event-block">
-          <h3>Screenshots</h3>
-          <div class="event-gallery smo-gallery">
-            <figure class="wide">
-              <img src="assets/social-media-office/walk-to-desk.svg" alt="Animation of a bot character walking across the pixel office floor to the gucci desk after being assigned work">
-              <figcaption>A bot character walks back to the gucci desk after being assigned work. A task bubble appears at the desk as they sit down. (The app’s on-screen labels are in Vietnamese; all data shown is sample data.)</figcaption>
-            </figure>
-            <figure class="wide">
-              <img src="assets/social-media-office/panel-fendi.svg" alt="The fendi research bot panel open beside the pixel office, showing a current task, a queued task, and an assign-task form">
-              <figcaption>The fendi (research) panel open beside the office, with a current task, a queued item, and the form used to assign work.</figcaption>
-            </figure>
-          </div>
         </div>
       </article>
+    </section>
+
+    <section class="section event-case" id="team">
+      <div class="section-heading">
+        <p class="eyebrow">My AI team</p>
+        <h2>Each assistant has <span>one job.</span></h2>
+      </div>
+      <p class="section-intro ai-team-intro">A team of Grok Bot agents I designed. Short names below, one role each.</p>
+      <div class="ai-team" aria-label="Grok Bot agents and their jobs">
+        <article><strong>Portfolio</strong><p>Builds and updates the portfolio</p></article>
+        <article><strong>Resume</strong><p>Tailors resumes</p></article>
+        <article><strong>Job Scout</strong><p>Finds and tracks job openings</p></article>
+        <article><strong>Research</strong><p>Researches and briefs</p></article>
+        <article><strong>Content</strong><p>Content and strategy</p></article>
+        <article><strong>Threads</strong><p>Manages Threads</p></article>
+        <article><strong>Instagram</strong><p>Creates Instagram work</p></article>
+        <article><strong>Photo</strong><p>Edits photos</p></article>
+        <article><strong>Video</strong><p>Edits video</p></article>
+        <article><strong>SQL</strong><p>Tutors SQL</p></article>
+        <article><strong>Python</strong><p>Tutors Python</p></article>
+        <article><strong>Power BI</strong><p>Tutors Power BI</p></article>
+        <article><strong>UX/UI</strong><p>Designs interfaces</p></article>
+        <article><strong>Front-end</strong><p>Front-end development</p></article>
+        <article><strong>Back-end</strong><p>Back-end development</p></article>
+        <article><strong>Full-stack</strong><p>Full-stack development</p></article>
+        <article><strong>Assistant</strong><p>Executive assistant</p></article>
+        <article><strong>Spreadsheets</strong><p>Excel and Google Sheets</p></article>
+        <article><strong>Process notes</strong><p>Process and technical notes</p></article>
+        <article><strong>Meta-agent</strong><p>Designs new bots</p></article>
+        <article><strong>Butler</strong><p>Personal errands</p></article>
+      </div>
+    </section>
+
+    <section class="smo-band" id="workflow">
+      <article class="section event-case">
+        <div class="section-heading">
+          <p class="eyebrow">Example workflow</p>
+          <h2>A portfolio project, <span>step by step.</span></h2>
+        </div>
+        <p class="section-intro ai-team-intro">Work moves along a path I control. A typical portfolio project looks like this.</p>
+        <ol class="ai-flow" aria-label="Portfolio project path">
+          <li>Idea</li>
+          <li>Build</li>
+          <li>Fact check</li>
+          <li>My approval</li>
+          <li>Publish</li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="section event-case" id="app">
+      <div class="section-heading">
+        <p class="eyebrow">An AI-assisted build</p>
+        <h2>Social Media <span>Office.</span></h2>
+      </div>
+      <p class="hero-description ai-app-lead">Social Media Office is a demo web app I built with AI coding assistants. It is a mini pixel-art office where I assign tasks, approve posts, and review weekly metrics for four in-app characters: fendi (research), dior (content and strategy), prada (photo), and gucci (Threads). The app itself does not use AI. All data in it is fictional demo data.</p>
+
+      <figure class="event-hero-shot smo-shot">
+        <img src="assets/social-media-office/office.svg" width="1200" height="806" alt="The Social Media Office web app, showing a pixel-art office with four bot desks and a review desk, plus tabs for the office, pending review, and weekly metrics" loading="lazy" decoding="async">
+        <figcaption>The office view: desks for fendi, dior, prada, and gucci, plus a review desk. Tabs along the top open the office, pending review, and weekly metrics. A demo-data badge is visible in the header.</figcaption>
+      </figure>
+
+      <div class="event-gallery smo-gallery">
+        <figure class="wide">
+          <img src="assets/social-media-office/walk-to-desk.svg" width="798" height="479" alt="Animation of a bot character walking across the pixel office floor to the gucci desk after being assigned work" loading="lazy" decoding="async">
+          <figcaption>A bot character walks back to the gucci desk after being assigned work. A task bubble appears at the desk as they sit down. (The app’s on-screen labels are in Vietnamese; all data shown is fictional demo data.)</figcaption>
+        </figure>
+        <figure class="wide">
+          <img src="assets/social-media-office/panel-fendi.svg" width="1200" height="806" alt="The fendi research bot panel open beside the pixel office, showing a current task, a queued task, and an assign-task form" loading="lazy" decoding="async">
+          <figcaption>The fendi (research) panel open beside the office, with a current task, a queued item, and the form used to assign work.</figcaption>
+        </figure>
+      </div>
     </section>
 
     <section class="section contact-section" id="contact">
